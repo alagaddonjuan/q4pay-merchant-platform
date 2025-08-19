@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Profile - Q4Pay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="payment-container">
+        <h2>Complete Your Business Profile</h2>
+        <p>Please provide your business details to continue.</p>
+
+        <form id="business-profile-form">
+            <div id="error-message" class="error-message"></div>
+
+            <div class="input-group">
+                <label for="businessName">Business Name</label>
+                <input type="text" id="businessName" required>
+            </div>
+            <div class="input-group">
+                <label for="businessAddress">Business Address</label>
+                <textarea id="businessAddress" rows="3" required></textarea>
+            </div>  
+            <div class="input-group">
+                <label for="cacNumber">CAC Registration Number</label>
+                <input type="text" id="cacNumber" placeholder="RC123456">
+                <button type="button" id="verify-cac-button" style="margin-top: 10px;">Verify CAC</button>
+                <div id="cac-status" class="cac-status"></div>
+            </div>          
+            <div class="input-group">
+                <label for="logo">Business Logo (Optional)</label>
+                <input type="file" id="logo" accept="image/*">
+            </div>
+            
+            <button type="submit">Save and Continue</button>
+        </form>
+    </div>
+
+    <script src="business-profile.js"></script>
+</body>
+</html>

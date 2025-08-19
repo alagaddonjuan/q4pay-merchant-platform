@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - Q4Pay</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <img src="../logo.png" alt="Q4pay Logo" class="logo">
+            <nav class="sidebar-nav">
+                <div class="stat-card-grid">
+    <div class="stat-card">
+        <h4>Total Commission Earned</h4>
+        <p>₦<span id="total-commission">0.00</span></p>
+    </div>
+</div>
+                <a href="#/merchants" class="nav-item active">Merchant Approvals</a>
+                <a href="#/payouts" class="nav-item">Pending Payouts</a>
+            </nav>
+            <div class="logout-section">
+                <button id="logout-button">Logout</button>
+            </div>
+        </aside>
+
+        <main class="main-content" id="content-area">
+            </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

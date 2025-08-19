@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="payment-container" style="max-width: 800px;">
+        <h2>Merchant Approvals</h2>
+        <table class="transaction-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Business Name</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="merchants-table-body">
+                </tbody>
+        </table>
+        <h2 style="margin-top: 40px;">Pending Payouts</h2>
+    <table class="transaction-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Business Name</th>
+                <th>Email</th>
+                <th>Amount</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="payouts-table-body">
+            </tbody>
+    </table>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

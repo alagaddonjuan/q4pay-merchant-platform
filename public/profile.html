@@ -1,0 +1,70 @@
+<h2>Profile & Settings</h2>
+
+<div class="stat-card">
+    <h4>Your Details</h4>
+    <div class="profile-details">
+        <div class="detail-row">
+            <span>First Name:</span>
+            <span id="profile-firstName">Loading...</span>
+        </div>
+        <div class="detail-row">
+            <span>Last Name:</span>
+            <span id="profile-lastName">Loading...</span>
+        </div>
+        <div class="detail-row">
+            <span>Email Address:</span>
+            <span id="profile-email">Loading...</span>
+        </div>
+        <div class="detail-row">
+            <span>Phone Number:</span>
+            <span id="profile-phone">Loading...</span>
+        </div>
+    </div>
+</div>
+<h3 style="margin-top: 40px;">Business Details</h3>
+<div class="stat-card">
+    <form id="business-profile-form" enctype="multipart/form-data">
+        <div id="error-message" class="error-message"></div>
+
+        <div class="input-group">
+            <label for="businessName">Business Name</label>
+            <input type="text" id="businessName" required>
+        </div>
+        <div class="input-group">
+            <label for="businessAddress">Business Address</label>
+            <textarea id="businessAddress" rows="3" required></textarea>
+        </div>
+        
+        <div class="input-group">
+            <label for="cacNumber">CAC Registration Number</label>
+            <input type="text" id="cacNumber" placeholder="RC123456">
+            <button type="button" id="verify-cac-button" style="margin-top: 10px;">Verify CAC</button>
+            <div id="cac-status" class="cac-status"></div>
+        </div>
+         <img id="current-logo" src="" alt="Current Logo" style="max-width: 100px; display: none; margin-bottom: 10px;">
+    
+    <div class="input-group">
+        <label for="logo">Business Logo</label>
+        <input type="file" id="logo-input" name="logo" accept="image/*">
+    </div>
+
+        <button type="submit" style="margin-top: 20px;">Save Business Details</button>
+    </form>
+    <h3 style="margin-top: 40px;">Two-Factor Authentication (2FA)</h3>
+<div class="stat-card">
+    <div id="2fa-setup">
+        <p>Add an extra layer of security to your account.</p>
+        <button id="enable-2fa-button">Enable 2FA</button>
+    </div>
+    <div id="2fa-qr-code" style="display: none; text-align: center;">
+        <div id="2fa-enabled-message" style="display: none;">
+        <p style="color: #28a745; font-weight: 500;">✓ Two-Factor Authentication is enabled on your account.</p>
+    </div>
+        <p>1. Scan this QR code with your authenticator app.</p>
+        <img id="qr-code-image" src="" alt="QR Code">
+        <p>2. Enter the 6-digit code from your app below.</p>
+        <input type="text" id="2fa-token-input" placeholder="123456" style="text-align: center; max-width: 200px; margin: 10px auto;">
+        <button id="verify-2fa-button">Verify & Enable</button>
+    </div>
+</div>
+</div>

@@ -1,0 +1,34 @@
+<div id="approval-status-banner" class="notification error" style="display: none; margin-bottom: 20px;"></div>
+<h2>Dashboard Overview</h2>
+
+<div class="stat-card-grid">
+    
+    <div class="stat-card">
+        <h4>Total Transactions</h4>
+        <p id="transaction-count">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h4>Available for Payout</h4>
+        <p>₦<span id="current-balance">0.00</span></p>
+        <small id="pending-payout-display" style="display: none; color: var(--text-light); margin-top: 5px;"></small>
+        <button id="payout-request-button" style="margin-top: 15px; font-size: 14px; padding: 10px;">Request Payout</button>
+    </div>
+
+    <div class="stat-card">
+        <h4>Next Payout Date</h4>
+        <p id="next-payout-date">Tomorrow</p>
+    </div>
+
+    <div class="stat-card">
+        <h4>Total Payouts</h4>
+        <p>₦<span id="total-payouts">0.00</span></p>
+    </div>
+
+    <div class="stat-card" id="virtual-account-card">
+        <h4>Your Virtual Account</h4>
+        <p id="virtual-account-number">Loading...</p>
+        <button id="generate-va-button" style="display: none; margin-top: 10px;">Generate Account</button>
+    </div>
+
+</div>

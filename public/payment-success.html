@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="payment-container">
+        <img src="q4pay_logo.png" alt="Q4pay Logo" class="logo">
+        <h2 style="color: #28a745;">Payment Successful!</h2>
+        <p>Your transaction has been confirmed.</p>
+        
+        <div class="stat-card" style="margin-top: 30px;">
+            <div class="detail-row">
+                <span>Amount Paid:</span>
+                <span id="amount-paid">Loading...</span>
+            </div>
+            <div class="detail-row">
+                <span>Transaction Ref:</span>
+                <span id="transaction-ref">Loading...</span>
+            </div>
+        </div>
+
+        <div class="link-container">
+            <a href="/">Make Another Payment</a>
+        </div>
+    </div>
+    <script src="payment-status.js"></script>
+</body>
+</html>
